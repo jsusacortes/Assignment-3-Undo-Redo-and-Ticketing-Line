@@ -1,0 +1,12 @@
+Why is a stack the right choice for undo/redo?
+The stack follows Last in, first out order. In this case because is a collaborative
+text editor you want to be able to modify the last thing you did
+snd in this case is important to have the stacks and be able to undo
+and redo to keep track of actions
+Why is a queue better suited for the help desk?
+The queue follors first in first out. In this case is extremely useful because
+in a help desk you want to take the ticket or person that arrives first
+not the last one. Enque add customers to the back and dequeue removes them
+How do your implementations differ from Python’s built-in lists?
+Python lists can be use and I can do append, pop, insert, remove, and indexing.
+But they are not as optimal as the ones that I used today. 

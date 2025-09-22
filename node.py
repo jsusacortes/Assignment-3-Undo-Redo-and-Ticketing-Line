@@ -1,3 +1,6 @@
 # Implement your Node class here
+
 class Node:
-    pass # delete this line
+    def __init__(self, name):
+        self.name = name
+        self.next = None
